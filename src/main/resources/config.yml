@@ -1,0 +1,15 @@
+require-axe: true
+require-sneak: false
+disable-while-sneaking: true
+ignore-creative: true
+max-logs: 128
+min-leaves: 3
+allow-tool-break: false
+
+messages:
+  enabled: "&aTimberDrop enabled."
+  disabled: "&eTimberDrop disabled."
+  reloaded: "&aTimberDrop configuration reloaded."
+  no-permission: "&cYou do not have permission to use this command."
+  player-only: "&cOnly players can toggle TimberDrop."
+  usage: "&eUsage: /timber <toggle|reload>"

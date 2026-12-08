@@ -1,0 +1,20 @@
+name: TimberDrop
+version: '1.0.0'
+main: io.github.hsdhdxhhx.timberdrop.TimberDropPlugin
+api-version: '1.21'
+description: Tree felling plugin for Paper servers with natural leaf detection and axe durability handling.
+
+commands:
+  timber:
+    description: Toggle TimberDrop or reload the configuration.
+    usage: /timber <toggle|reload>
+    aliases:
+      - td
+
+permissions:
+  timberdrop.use:
+    description: Allows felling trees with TimberDrop and toggling the feature.
+    default: true
+  timberdrop.admin:
+    description: Allows reloading the TimberDrop configuration.
+    default: op
